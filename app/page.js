@@ -153,7 +153,7 @@ function Filmstrip() {
           <div>
             <Label>SEQ. 02 / SELECTED WORKS</Label>
             <h2 className={`${sans.className} font-bold uppercase leading-[0.9] mt-3 text-[clamp(2.2rem,6vw,5rem)]`}>
-              Works<span style={{ color: RED }}>.</span> <span style={{ color: MUTED }}>14 frames</span>
+              Works<span style={{ color: RED }}>.</span> <span style={{ color: MUTED }}>{work.length} frames</span>
             </h2>
           </div>
           <Label className="hidden md:block">KEEP SCROLLING ↓ DRAGS THE REEL →</Label>
