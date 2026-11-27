@@ -25,7 +25,7 @@ const ACCENT = "#FF3B00";
 const work = [
   {
     no: "01", title: "Regent", year: "2026",
-    blurb: "An AI operating team for a startup, built in 5 days (315 commits). A founder sets an objective, an AI CEO plans it into tasks for twelve department agents, and a CFO, COO and Chief of Staff review the work and write the daily brief. Every action passes a policy engine that allows it, blocks it or holds it for a person to approve, with spend caps, per-agent budgets, approval timers, idempotent tool runs and a kill switch, all enforced in code rather than prompts. 137 API routes with login and role checks, Row-Level Security, 22 durable workflows and a live dashboard over Supabase Realtime.",
+    blurb: "An AI operating team for a startup that I built at OyeLabs in 5 days (315 commits). A founder sets an objective, an AI CEO plans it into tasks for twelve department agents, and a CFO, COO and Chief of Staff review the work and write the daily brief. Every action passes a policy engine that allows it, blocks it or holds it for a person to approve, with spend caps, per-agent budgets, approval timers, idempotent tool runs and a kill switch, all enforced in code rather than prompts. 137 API routes with login and role checks, Row-Level Security, 22 durable workflows and a live dashboard over Supabase Realtime.",
     stack: ["Next.js 16", "Supabase", "Vercel Workflow", "Claude"], tag: "16 agents, governed in code",
     href: "https://github.com/rajaaryan779",
   },
@@ -143,7 +143,7 @@ const certs = [
 const moreCerts = "Also completed: Python (University of Michigan), Data Visualization with R (IBM) and Tableau, Java (IIT Bombay Spoken Tutorial), Deep Learning CNN image classification, C and C++.";
 
 const journey = [
-  { year: "2026", role: "AI Engineering Intern", org: "OyeLabs Technologies", note: "Jenna, WhatsCRM, MEE, Ultron & security audit" },
+  { year: "2026", role: "AI Engineering Intern", org: "OyeLabs Technologies", note: "Regent, Jenna, WhatsCRM, MEE, Ultron & security audit" },
   { year: "2025", role: "AI Intern", org: "Elevate Labs", note: "LSTM stock-price forecasting" },
   { year: "2024", role: "B.Tech CSE (AI/ML)", org: "Pimpri Chinchwad University", note: "Final year · 2nd prize, PCU InnovateX" },
   { year: "2021", role: "Diploma in AI/ML", org: "K.K. Wagh Polytechnic", note: "Where it started" },
