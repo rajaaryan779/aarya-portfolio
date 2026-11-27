@@ -63,7 +63,7 @@ const capabilities = [
 ];
 
 const journey = [
-  { year: "2026", role: "AI Engineering Intern", org: "OyeLabs Technologies" },
+  { year: "2026", role: "AI Automation Intern", org: "OyeLabs Technologies" },
   { year: "2025", role: "AI Intern", org: "Elevate Labs" },
   { year: "2024", role: "B.Tech CSE · AI/ML", org: "Pimpri Chinchwad University" },
   { year: "2021", role: "Diploma · AI/ML", org: "K.K. Wagh Polytechnic" },

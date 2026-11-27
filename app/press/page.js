@@ -102,7 +102,7 @@ export default function Press() {
             </div>
             <div>
               <div className="text-[11px] uppercase tracking-widest pb-2" style={{ borderBottom: `1px solid ${INK}` }}>Career Record</div>
-              {[["2026", "AI Engineering Intern, OyeLabs"], ["2025", "AI Intern, Elevate Labs"], ["2024", "B.Tech CSE (AI/ML), PCU"], ["2021", "Diploma AI/ML, K.K. Wagh"]].map(([y, r]) => (
+              {[["2026", "AI Automation Intern, OyeLabs"], ["2025", "AI Intern, Elevate Labs"], ["2024", "B.Tech CSE (AI/ML), PCU"], ["2021", "Diploma AI/ML, K.K. Wagh"]].map(([y, r]) => (
                 <div key={y} className="py-2 text-sm" style={{ borderBottom: "1px dotted rgba(26,24,21,0.3)" }}><b>{y}</b> — {r}</div>
               ))}
             </div>

@@ -98,7 +98,7 @@ const certs = [
 ];
 
 const journey = [
-  { year: "2026", role: "AI Engineering Intern", org: "OyeLabs Technologies", note: "Jenna, WhatsCRM & MEE" },
+  { year: "2026", role: "AI Automation Intern", org: "OyeLabs Technologies", note: "Jenna, WhatsCRM & MEE" },
   { year: "2025", role: "AI Intern", org: "Elevate Labs", note: "LSTM stock-price forecasting" },
   { year: "2024", role: "B.Tech CSE — AI/ML", org: "Pimpri Chinchwad University", note: "Final year · 2nd prize, PCU InnovateX" },
   { year: "2021", role: "Diploma in AI/ML", org: "K.K. Wagh Polytechnic", note: "Where it started" },

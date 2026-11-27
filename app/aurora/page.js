@@ -30,7 +30,7 @@ const stack = [
 ];
 
 const journey = [
-  ["2026", "AI Engineering Intern", "OyeLabs Technologies"],
+  ["2026", "AI Automation Intern", "OyeLabs Technologies"],
   ["2025", "AI Intern", "Elevate Labs"],
   ["2024", "B.Tech CSE · AI/ML", "Pimpri Chinchwad University"],
   ["2021", "Diploma · AI/ML", "K.K. Wagh Polytechnic"],

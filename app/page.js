@@ -270,7 +270,7 @@ export default function Cinema() {
             built <span style={{ color: RED }}>&amp;</span> secured.
           </h1>
           <p className="mt-8 max-w-xl text-base md:text-lg leading-relaxed" style={{ color: "rgba(236,232,223,0.72)" }}>
-            I am Aarya, a final-year B.Tech (AI/ML) student and AI Engineering Intern at OyeLabs.
+            I am Aarya, a final-year B.Tech (AI/ML) student who recently finished an AI Automation internship at OyeLabs (Jun to 18 Nov 2026).
             I build LLM systems that run in production, and I audit them before someone else does.
             Graduating May 2027.
           </p>

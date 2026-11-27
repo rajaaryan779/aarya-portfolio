@@ -182,7 +182,7 @@ export default function Minimal() {
           <Up delay={0.15} className="col-span-2">
             <div className="h-full rounded-3xl p-6 flex flex-col justify-center" style={{ background: CARD }}>
               <div className="text-sm font-medium mb-1" style={{ color: GREY }}>Currently</div>
-              <div className="text-lg md:text-xl font-medium leading-snug">AI Engineering Intern at <span style={{ color: BLUE }}>OyeLabs</span> — building Jenna, WhatsCRM & MEE.</div>
+              <div className="text-lg md:text-xl font-medium leading-snug">AI Automation Intern at <span style={{ color: BLUE }}>OyeLabs</span>: built Jenna, WhatsCRM & MEE.</div>
             </div>
           </Up>
           <Up delay={0.2}>

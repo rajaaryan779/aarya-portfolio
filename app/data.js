@@ -119,7 +119,7 @@ export const certs = [
 export const moreCerts = "Also completed: Python (University of Michigan), Data Visualization with R (IBM) and Tableau, Java (IIT Bombay Spoken Tutorial), Deep Learning CNN image classification, C and C++.";
 
 export const journey = [
-  { year: "2026", role: "AI Engineering Intern", org: "OyeLabs Technologies", note: "Regent, Jenna, WhatsCRM, MEE, Ultron & security audit" },
+  { year: "2026", role: "AI Automation Intern", org: "OyeLabs Technologies", note: "Regent, Jenna, WhatsCRM, MEE, Ultron & security audit" },
   { year: "2025", role: "AI Intern", org: "Elevate Labs", note: "LSTM stock-price forecasting" },
   { year: "2024", role: "B.Tech CSE (AI/ML)", org: "Pimpri Chinchwad University", note: "Final year · 2nd prize, PCU InnovateX" },
   { year: "2021", role: "Diploma in AI/ML", org: "K.K. Wagh Polytechnic", note: "Where it started" },
