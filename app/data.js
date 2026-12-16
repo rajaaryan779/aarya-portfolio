@@ -6,38 +6,38 @@ export const work = [
     href: "https://www.linkedin.com/feed/update/urn:li:activity:7532143082004312064/",
   },
   {
-    no: "02", title: "SEVA", year: "2026",
-    blurb: "A two-sided local-services marketplace. Find or register service providers by category and area, with phone numbers masked until unlocked and a pay-to-reveal contact flow on both sides. It ships as a PWA and an Android app through Capacitor, on a zero-dependency Node backend (node:http plus the built-in node:sqlite) with server-side input validation.",
-    stack: ["Capacitor", "PWA", "Node.js", "SQLite"], tag: "Pay-to-unlock marketplace",
+    no: "02", title: "Jenna", year: "2026",
+    blurb: "An AI financial coaching app I worked on at OyeLabs. I added a deterministic fast-path that answers read-only money questions with no LLM call, cutting p50 chat latency from about 1,950ms to 115ms, about 17x. A fabrication guard checks every dollar figure in a reply against real transaction data before the user sees it, so the assistant never invents a balance. Deployed to AWS ECS through GitHub Actions.",
+    stack: ["FastAPI", "Amazon Bedrock", "PostgreSQL", "AWS ECS"], tag: "~17x faster reads",
     href: "https://github.com/rajaaryan779",
   },
   {
-    no: "03", title: "Jenna", year: "2026",
-    blurb: "An AI financial coaching app I build at OyeLabs. I added a deterministic fast-path that answers read-only money questions with no LLM call, dropping response time from roughly 1,950ms to 115ms, about 17x. A fabrication guard then checks every dollar figure against real transaction data before it reaches you, so the assistant never invents a balance.",
-    stack: ["FastAPI", "Amazon Bedrock", "PostgreSQL"], tag: "~17x faster reads",
-    href: "https://github.com/rajaaryan779",
-  },
-  {
-    no: "04", title: "WhatsCRM", year: "2026",
-    blurb: "A WhatsApp CRM I build at OyeLabs. Every incoming message flows through OpenAI embeddings into a pgvector store, then surfaces the most relevant past context alongside an AI-drafted reply. Idempotent upserts hold it at zero message loss even under bursts of concurrent webhooks.",
-    stack: ["FastAPI", "pgvector", "OpenAI"], tag: "Zero message loss",
-    href: "https://github.com/rajaaryan779",
-  },
-  {
-    no: "05", title: "Market Expansion Engine (MEE)", year: "2026",
-    blurb: "A multi-tenant B2B lead-gen and AI outreach platform I build at OyeLabs. Converted it from single-tenant to a real SaaS: composite (owner_id, place_id) keys and Row-Level Security across all 8 tables, so tenant isolation is enforced by Postgres, not hopeful application code. A thin Next.js control plane hands scrape/crawl/LLM work to n8n, with a live dashboard over Supabase Realtime.",
-    stack: ["Next.js", "Supabase RLS", "n8n", "Groq"], tag: "RLS across 8 tables",
-    href: "https://github.com/rajaaryan779/MEE",
-  },
-  {
-    no: "06", title: "Alianza Security Audit", year: "2026",
-    blurb: "An independent security audit and agentic QA engagement on a 39-module NestJS/PostgreSQL real-estate SaaS. I surfaced 185 findings (66 entities, 56 REST controllers audited) and built an autonomous QA Testing Agent that boots the real app against a live database, writes Jest/Supertest integration tests, and reproduced 4 critical vulnerabilities as fail-first regression tests verified red-to-green.",
+    no: "03", title: "Alianza Security Audit", year: "2026",
+    blurb: "A security audit and agentic QA engagement on a 39-module NestJS/PostgreSQL real-estate SaaS. I surfaced 185 findings (66 entities, 56 REST controllers audited) and built an autonomous QA Testing Agent that boots the real app against a live database, writes Jest/Supertest integration tests, and reproduced 4 critical vulnerabilities as fail-first regression tests verified red-to-green.",
     stack: ["NestJS", "PostgreSQL", "Jest/Supertest"], tag: "185 findings, 4 verified",
     href: "https://github.com/rajaaryan779",
   },
   {
+    no: "04", title: "Seva", year: "2026",
+    blurb: "An Android app where people find and request local service providers across 66 categories in English, Hindi and Marathi, with district, taluka and area pickers covering 49,634 Maharashtra localities. The Express and SQLite API never exposes a provider's coordinates (it returns distance only) and rolls back failed saves. GitHub Actions publishes each APK as a numbered release with an in-app update link, backed by 489 automated tests.",
+    stack: ["React Native (Expo)", "TypeScript", "Express", "SQLite"], tag: "489 tests, 3 languages",
+    href: "https://github.com/rajaaryan779",
+  },
+  {
+    no: "05", title: "Market Expansion Engine (MEE)", year: "2026",
+    blurb: "A multi-tenant B2B outreach SaaS I built at OyeLabs, with a 5-stage pipeline: scrape, enrich with live DNS MX checks, score leads 0 to 100, LLM-written outreach, then send and track. I converted it from single-tenant to a real SaaS: composite (owner_id, place_id) keys and Row-Level Security across all 8 tables, so tenant isolation is enforced by Postgres, not hopeful application code. A thin Next.js control plane hands scrape/crawl/LLM work to n8n, with a live dashboard over Supabase Realtime.",
+    stack: ["Next.js", "Supabase RLS", "n8n", "Groq"], tag: "RLS across 8 tables",
+    href: "https://github.com/rajaaryan779/MEE",
+  },
+  {
+    no: "06", title: "WhatsCRM", year: "2026",
+    blurb: "A WhatsApp CRM I worked on at OyeLabs. Every incoming message flows through OpenAI embeddings into a pgvector store, then surfaces the most relevant past context alongside an AI-drafted reply. Idempotent upserts hold it at zero message loss even under bursts of concurrent webhooks.",
+    stack: ["FastAPI", "pgvector", "OpenAI"], tag: "Zero message loss",
+    href: "https://github.com/rajaaryan779",
+  },
+  {
     no: "07", title: "Ultron", year: "2026",
-    blurb: "Mission control for a crew of AI agents. An orchestrator plans each goal, specialist agents (research, writer, developer, librarian) do the work, and a person approves the plan. The Agentic City dashboard shows one building per agent with live status, history and chat. Text and voice chat with on-machine transcription, Telegram access, a task board and a searchable results library.",
+    blurb: "Mission control for a crew of AI agents. An orchestrator plans each goal, 4 specialist agents (research, writer, developer, librarian) do the work, and a person approves the plan. The Agentic City dashboard shows one building per agent with live status, history and chat. Text and voice chat with on-machine transcription, Telegram access, a task board and a searchable results library.",
     stack: ["Python", "Hermes agents", "Ollama", "Telegram"], tag: "Multi-agent mission control",
     href: "https://github.com/rajaaryan779",
   },
@@ -98,14 +98,11 @@ export const work = [
 ];
 
 export const stack = [
-  { group: "AI / LLMs",   items: ["LangChain", "LangGraph", "RAG", "Grounded Generation", "Claude", "Gemini", "Groq LLaMA", "FAISS", "Pinecone", "pgvector", "Sentence-Transformers", "Amazon Bedrock"] },
-  { group: "Backend",     items: ["FastAPI", "Flask", "PostgreSQL", "SQLAlchemy", "Alembic", "REST", "JWT", "asyncio"] },
-  { group: "Mobile",      items: ["Kotlin", "Jetpack Compose", "Firebase", "Firestore"] },
-  { group: "Automation",  items: ["n8n", "WhatsApp API", "Telegram API", "Webhooks", "Supabase", "Cloudflare R2"] },
-  { group: "Security",    items: ["Security audits", "IDOR / mass-assignment testing", "Row-Level Security", "Burp Suite", "OWASP Juice Shop"] },
-  { group: "Languages",   items: ["Python", "TypeScript", "JavaScript", "Kotlin", "SQL"] },
-  { group: "Workflow",    items: ["Cursor", "Claude Code", "Git", "GitHub Actions", "Vercel", "Docker", "AWS"] },
-  { group: "DevOps (coursework)", items: ["Docker", "Kubernetes", "Terraform", "Ansible", "Jenkins"] },
+  { group: "Languages",            items: ["Python", "TypeScript", "JavaScript", "SQL", "Bash"] },
+  { group: "AI and LLMs",          items: ["LLM applications", "RAG", "AI agents and multi-agent systems", "LangChain", "LangGraph", "MCP", "Prompt engineering", "Embeddings", "pgvector", "FAISS", "Pinecone", "Amazon Bedrock (Claude)"] },
+  { group: "Backend and Data",     items: ["FastAPI", "Next.js", "React", "REST APIs", "PostgreSQL", "Supabase (RLS, Realtime)", "Redis", "Firebase", "SQLAlchemy", "Alembic", "Zod"] },
+  { group: "Cloud and Tools",      items: ["AWS (ECS, RDS, CDK, CloudWatch)", "Docker", "GitHub Actions", "Vercel", "Git", "Linux", "n8n"] },
+  { group: "Security and Testing", items: ["OWASP Top 10", "OWASP LLM Top 10", "IDOR and mass-assignment testing", "Auth and authorization", "Burp Suite", "Jest", "Supertest", "Playwright"] },
 ];
 
 export const certs = [
@@ -125,8 +122,8 @@ export const certs = [
 export const moreCerts = "Also completed: Python (University of Michigan), Data Visualization with R (IBM) and Tableau, Java (IIT Bombay Spoken Tutorial), Deep Learning CNN image classification, C and C++.";
 
 export const journey = [
-  { year: "2026", role: "AI Automation Intern", org: "OyeLabs Technologies", note: "Jenna, WhatsCRM, MEE, Ultron & security audit" },
-  { year: "2025", role: "AI Intern", org: "Elevate Labs", note: "LSTM stock-price forecasting" },
-  { year: "2024", role: "B.Tech CSE (AI/ML)", org: "Pimpri Chinchwad University", note: "Final year · 2nd prize, PCU InnovateX" },
-  { year: "2021", role: "Diploma in AI/ML", org: "K.K. Wagh Polytechnic", note: "Where it started" },
+  { year: "2026", role: "AI Automation Intern", org: "OyeLabs Technologies", note: "18 May to 18 Nov 2026 · Jenna, WhatsCRM, MEE and Ultron" },
+  { year: "2025", role: "AI Intern", org: "Elevate Labs", note: "May to Jun 2025 · LSTM stock forecasting with a backtesting harness" },
+  { year: "2024", role: "B.Tech CSE (AI/ML)", org: "Pimpri Chinchwad University", note: "2024 to May 2027 · CGPA 7.8/10 · 2nd prize, PCU InnovateX 2025" },
+  { year: "2021", role: "Diploma in AI/ML", org: "K.K. Wagh Polytechnic", note: "2021 to 2024 · Nashik" },
 ];

@@ -1,32 +1,21 @@
-# Aarya Vaidya — Portfolio
+# Aarya Vaidya: portfolio
 
-Next.js portfolio with Framer Motion animations and Tailwind CSS.
+Personal portfolio of Aarya Vaidya, AI/ML engineer (LLM systems, AI agents and application security). Live at [aarya-portfolio-kohl.vercel.app](https://aarya-portfolio-kohl.vercel.app).
 
-## Quick Start
+The projects, skills and timeline on the site come from `app/data.js` and match the one-page resume served at `/Aarya_Resume.pdf`.
+
+## Run it locally
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000)
+Open http://localhost:3000.
 
-## Build for Production
+## Stack
 
-```bash
-npm run build
-npm start
-```
-
-## Tech Stack
-- **Next.js 14** (App Router)
-- **Tailwind CSS**
-- **Framer Motion** (animations)
-- **react-intersection-observer** (scroll triggers)
-
-## Sections
-1. **Hero** — Typing animation, floating orbs, profile card
-2. **About** — Timeline, stats, personal bio
-3. **Projects** — SentimentIQ, CarbonTrack, VisionNet, FlowMind
-4. **Skills** — Animated skill bars, tech badge cloud
-5. **Contact** — Direct links + contact form (opens mailto)
+- Next.js 14 (App Router)
+- Tailwind CSS
+- Framer Motion
+- Deployed on Vercel

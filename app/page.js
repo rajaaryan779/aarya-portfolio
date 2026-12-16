@@ -311,8 +311,8 @@ export default function Cinema() {
           {[
             { n: 17, s: "x", l: "Faster financial answers", d: "1,950ms to 115ms in Jenna" },
             { n: 185, s: "", l: "Findings in a security audit", d: "4 verified as fail-first tests" },
-            { n: 19, s: "", l: "Live n8n workflows", d: "RAG, agents, WhatsApp, voice" },
-            { n: 93, s: "%", l: "Auth latency cut", d: "15ms to under 1ms in DreamHome" },
+            { n: 489, s: "", l: "Automated tests in Seva", d: "Jest and Supertest, run in CI" },
+            { n: 137, s: "", l: "API routes in Regent", d: "Login, role checks and RLS" },
           ].map((s, i) => (
             <Reveal key={s.l} delay={i * 0.08}>
               <div className="text-[clamp(3.5rem,9vw,8rem)] font-bold leading-none tracking-[-0.04em]"><Counter to={s.n} suffix={s.s} /></div>
@@ -357,8 +357,8 @@ export default function Cinema() {
               multi-agent automation, Postgres row-level security and security audits.
             </p>
             <p className="mt-8 max-w-xl leading-relaxed" style={{ color: "rgba(236,232,223,0.7)" }}>
-              I am looking for internships and graduate AI/ML or security roles, anywhere in the world.
-              Available remotely now and full-time from mid-2027, open to relocation and visa sponsorship.
+              I am looking for AI internships and AI engineering roles, with AI agents first and security next.
+              I can join immediately and full-time, remote or on site, and I am open to relocation.
             </p>
           </Reveal>
           <div className="md:col-span-5">
@@ -409,7 +409,7 @@ export default function Cinema() {
       <section id="contact" className="relative px-5 md:px-10 pt-24 pb-10 overflow-hidden">
         <div aria-hidden className="absolute inset-x-0 bottom-0 h-2/3" style={{ background: `radial-gradient(70% 100% at 50% 100%, ${GREEN}66, transparent)` }} />
         <div className="relative">
-          <Seq n="06" title="LET'S ROLL" right="NOW BOOKING · REMOTE NOW, FULL-TIME FROM MID-2027" />
+          <Seq n="06" title="LET'S ROLL" right="NOW BOOKING · AVAILABLE NOW, FULL-TIME" />
           <a href={`mailto:${EMAIL}`} data-cursor="Mail" className="block font-bold uppercase leading-[0.86] tracking-[-0.03em] text-[clamp(3rem,12vw,12rem)] hover:opacity-80 transition-opacity">
             Let&apos;s <span style={{ color: RED }}>roll</span> ↗
           </a>
