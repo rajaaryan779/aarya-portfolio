@@ -1,7 +1,7 @@
 export const work = [
   {
     no: "01", title: "Regent", year: "2026",
-    blurb: "An AI operating team for a startup that I built in 5 days (315 commits). A founder sets an objective, an AI CEO plans it into tasks for twelve department agents, and a CFO, COO and Chief of Staff review the work and write the daily brief. Every action passes a policy engine that allows it, blocks it or holds it for a person to approve, with spend caps, per-agent budgets, approval timers, idempotent tool runs and a kill switch, all enforced in code rather than prompts. 137 API routes with login and role checks, Row-Level Security, 22 durable workflows and a live dashboard over Supabase Realtime.",
+    blurb: "An AI operating team for a startup that I built in 5 days (300+ commits). A founder sets an objective, an AI CEO plans it into tasks for twelve department agents, and a CFO, COO and Chief of Staff review the work and write the daily brief. Every action passes a policy engine that allows it, blocks it or holds it for a person to approve, with spend caps, per-agent budgets, approval timers, idempotent tool runs and a kill switch, all enforced in code rather than prompts. 137 API routes with role checks when login is switched on, Row-Level Security policies tested separately, 22 durable workflows and a live dashboard over Supabase Realtime.",
     stack: ["Next.js 16", "Supabase", "Vercel Workflow", "Claude"], tag: "16 agents, governed in code",
     href: "https://www.linkedin.com/feed/update/urn:li:activity:7532143082004312064/",
   },
@@ -25,9 +25,9 @@ export const work = [
   },
   {
     no: "05", title: "Market Expansion Engine (MEE)", year: "2026",
-    blurb: "A multi-tenant B2B outreach SaaS I built at OyeLabs, with a 5-stage pipeline: scrape, enrich with live DNS MX checks, score leads 0 to 100, LLM-written outreach, then send and track. I converted it from single-tenant to a real SaaS: composite (owner_id, place_id) keys and Row-Level Security across all 8 tables, so tenant isolation is enforced by Postgres, not hopeful application code. A thin Next.js control plane hands scrape/crawl/LLM work to n8n, with a live dashboard over Supabase Realtime.",
+    blurb: "I built the security layer of a colleague's multi-tenant B2B outreach SaaS during my OyeLabs internship. The product runs a 5-stage pipeline (scrape, enrich, score leads, LLM-written outreach, send and track). I added composite (owner_id, place_id) keys and Row-Level Security across all 8 tables, so tenant isolation is enforced by Postgres, not hopeful application code.",
     stack: ["Next.js", "Supabase RLS", "n8n", "Groq"], tag: "RLS across 8 tables",
-    href: "https://github.com/rajaaryan779/MEE",
+    href: "https://github.com/rajaaryan779",
   },
   {
     no: "06", title: "WhatsCRM", year: "2026",
@@ -49,8 +49,8 @@ export const work = [
   },
   {
     no: "09", title: "Ai Office", year: "2026",
-    blurb: "A grounded AI reference platform where API keys never reach the client and answers come only from retrieved official source text, with multi-provider LLM fallback through Cloud Functions, server-side Firestore security rules, and 500+ automated tests (unit, server, rules, and Playwright e2e with axe accessibility checks). It includes a Marathi assistant for Maharashtra government employees over 534 Government Resolutions, which I bulk-downloaded by reverse-engineering the state GR portal and OCR'd with Tesseract. It answers strictly from the GR text, cites the source PDF, and refuses rather than fabricates when nothing supports the question.",
-    stack: ["React", "TypeScript", "Firebase", "Kotlin"], tag: "Grounded, 534 GRs, 500+ tests",
+    blurb: "A grounded AI reference platform where API keys never reach the client and answers come only from retrieved official source text, with multi-provider LLM fallback through Cloud Functions, server-side Firestore security rules, and 500+ automated tests (unit, server, rules, and Playwright e2e with axe accessibility checks). It includes a Marathi assistant for Maharashtra government employees over 440+ Government Resolutions, which I bulk-downloaded by reverse-engineering the state GR portal and OCR'd with Tesseract. It answers strictly from the GR text, cites the source PDF, and refuses rather than fabricates when nothing supports the question.",
+    stack: ["React", "TypeScript", "Firebase", "Kotlin"], tag: "Grounded, 440+ GRs, 500+ tests",
     href: "https://ai-office.web.app",
   },
   {
@@ -79,8 +79,8 @@ export const work = [
   },
   {
     no: "14", title: "AI Automation Suite", year: "2026",
-    blurb: "19 production n8n workflows: RAG pipelines (Google Drive to Pinecone to Gemini), multi-agent bots with per-user memory namespacing, WhatsApp & Telegram automations, and Whisper voice transcription. Plumbing that quietly saves people hours every day.",
-    stack: ["n8n", "Pinecone", "Gemini"], tag: "19 live workflows",
+    blurb: "19 n8n workflows: RAG pipelines (Google Drive to Pinecone to Gemini), multi-agent bots with per-user memory namespacing, WhatsApp & Telegram automations, and Whisper voice transcription. Plumbing that quietly saves people hours every day.",
+    stack: ["n8n", "Pinecone", "Gemini"], tag: "19 workflows",
     href: "https://github.com/rajaaryan779/n8n-workflows",
   },
   {
@@ -124,6 +124,6 @@ export const moreCerts = "Also completed: Python (University of Michigan), Data 
 export const journey = [
   { year: "2026", role: "AI Automation Intern", org: "OyeLabs Technologies", note: "18 May to 18 Nov 2026 · Jenna, WhatsCRM, MEE and Ultron" },
   { year: "2025", role: "AI Intern", org: "Elevate Labs", note: "May to Jun 2025 · LSTM stock forecasting with a backtesting harness" },
-  { year: "2024", role: "B.Tech CSE (AI/ML)", org: "Pimpri Chinchwad University", note: "2024 to May 2027 · CGPA 7.8/10 · 2nd prize, PCU InnovateX 2025" },
+  { year: "2024", role: "B.Tech CSE (AI/ML)", org: "Pimpri Chinchwad University", note: "2024 to May 2027 · CGPA 7.7/10 · 2nd prize, PCU InnovateX 2025" },
   { year: "2021", role: "Diploma in AI/ML", org: "K.K. Wagh Polytechnic", note: "2021 to 2024 · Nashik" },
 ];
